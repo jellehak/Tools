@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#10131a" />
+    <meta
+      name="description"
+      content="A simple Three.js GLB viewer with drag and drop loading, orbit controls, and export tools."
+    />
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="icon" href="./icons/modeler.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/modeler.svg" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Modeler</title>
+    <script type="importmap">
+      {
+        "imports": {
+          "vue": "https://unpkg.com/vue@3/dist/vue.esm-browser.prod.js",
+          "three": "https://unpkg.com/three@0.165.0/build/three.module.js",
+          "three/addons/": "https://unpkg.com/three@0.165.0/examples/jsm/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

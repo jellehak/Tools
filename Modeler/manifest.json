@@ -1,0 +1,18 @@
+{
+  "name": "Modeler",
+  "short_name": "Modeler",
+  "description": "A simple Three.js GLB viewer with orbit controls and export tools.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10131a",
+  "theme_color": "#10131a",
+  "icons": [
+    {
+      "src": "./icons/modeler.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

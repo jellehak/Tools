@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Modeler icon">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="56" x2="448" y2="456" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1a3145" />
+      <stop offset="0.55" stop-color="#0f1f31" />
+      <stop offset="1" stop-color="#050b12" />
+    </linearGradient>
+    <linearGradient id="cube" x1="132" y1="124" x2="372" y2="388" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6ae4ff" />
+      <stop offset="1" stop-color="#46c6ff" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)" />
+  <path d="M140 182 256 114l116 68v148l-116 68-116-68V182Z" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="12" />
+  <path d="M256 114v216" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="12" />
+  <path d="m140 182 116 68 116-68" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="12" />
+  <path d="m140 330 116-68 116 68" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="12" />
+  <path d="M256 138 346 190v104l-90 52-90-52V190l90-52Z" fill="url(#cube)" opacity="0.95" />
+  <circle cx="256" cy="256" r="26" fill="#081018" opacity="0.6" />
+  <circle cx="256" cy="256" r="12" fill="#eef4ff" />
+</svg>
